@@ -524,3 +524,8 @@ flutter.dev
 gemini.google.com
 antigravity.google
 mirrors.almalinux.org
+chat.qwen.ai
+checkout.stripe.com
+openrouter.ai
+literouter.com/login_form.php
+www.tokenrouter.com/login
